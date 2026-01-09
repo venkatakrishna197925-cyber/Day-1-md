@@ -1,0 +1,939 @@
+Certainly, Krishna! Below is a **complete NEET 2026 model exam paper** with 45 questions each from Physics, Chemistry, Botany, and Zoology, formatted in Markdown for easy copy-paste to GitHub or any other platform.
+
+---
+
+# NEET 2026 Model Exam Paper
+
+---
+
+## Physics (45 Questions)
+
+1. A particle moves in a straight line with velocity \( v = at + b \). Find displacement in time \( t \).  
+   A) \( at^2 + bt \)  
+   B) \( \frac{1}{2}at^2 + bt \)  
+   C) \( at^2 - bt \)  
+   D) \( bt - \frac{1}{2}at^2 \)  
+   **Answer:** B
+
+2. Two bodies of masses \( m \) and \( 2m \) collide elastically. Initially only \( m \) is moving. Final velocity of \( 2m \) is:  
+   A) \( u \)  
+   B) \( \frac{2u}{3} \)  
+   C) \( \frac{u}{3} \)  
+   D) \( \frac{4u}{3} \)  
+   **Answer:** B
+
+3. A wire of resistance \( R \) is stretched to double its length. New resistance is:  
+   A) \( \frac{R}{2} \)  
+   B) \( R \)  
+   C) \( 2R \)  
+   D) \( 4R \)  
+   **Answer:** D
+
+4. Magnetic field at center of circular loop carrying current \( I \) is proportional to:  
+   A) \( \frac{I}{r^2} \)  
+   B) \( Ir \)  
+   C) \( \frac{I}{r} \)  
+   D) \( \frac{r}{I} \)  
+   **Answer:** C
+
+5. A photon has energy \( E \). Its momentum is:  
+   A) \( \frac{E}{c} \)  
+   B) \( Ec \)  
+   C) \( mc^2 \)  
+   D) \( h\nu^2 \)  
+   **Answer:** A
+
+6. In Young’s double slit experiment, fringe width is:  
+   A) \( \frac{\lambda D}{d} \)  
+   B) \( \frac{d}{\lambda D} \)  
+   C) \( \frac{\lambda d}{D} \)  
+   D) \( \frac{D}{\lambda d} \)  
+   **Answer:** A
+
+7. The SI unit of electric field is:  
+   A) Volt/meter  
+   B) Newton/Coulomb  
+   C) Both A and B  
+   D) Joule/Coulomb  
+   **Answer:** C
+
+8. The work done by a conservative force in a closed path is:  
+   A) Zero  
+   B) Positive  
+   C) Negative  
+   D) Depends on path  
+   **Answer:** A
+
+9. The time period of a simple pendulum depends on:  
+   A) Length of pendulum  
+   B) Mass of bob  
+   C) Amplitude  
+   D) Both B and C  
+   **Answer:** A
+
+10. The velocity of sound is maximum in:  
+    A) Solids  
+    B) Liquids  
+    C) Gases  
+    D) Vacuum  
+    **Answer:** A
+
+11. The moment of inertia of a solid sphere about its diameter is:  
+    A) \( \frac{2}{5}MR^2 \)  
+    B) \( \frac{3}{5}MR^2 \)  
+    C) \( \frac{1}{2}MR^2 \)  
+    D) \( MR^2 \)  
+    **Answer:** A
+
+12. The unit of magnetic flux is:  
+    A) Tesla  
+    B) Weber  
+    C) Ampere  
+    D) Henry  
+    **Answer:** B
+
+13. The acceleration due to gravity on a planet is 1.5 times that on Earth. The time period of a simple pendulum on the planet if it is 2 s on Earth is:  
+    A) 1.63 s  
+    B) 2.45 s  
+    C) 3 s  
+    D) 1 s  
+    **Answer:** A
+
+14. The work done by frictional force is:  
+    A) Positive  
+    B) Negative  
+    C) Zero  
+    D) Depends on situation  
+    **Answer:** B
+
+15. The electric potential due to a point charge is:  
+    A) \( \frac{kq}{r^2} \)  
+    B) \( \frac{kq}{r} \)  
+    C) \( kr^2 \)  
+    D) \( kr \)  
+    **Answer:** B
+
+16. The capacitance of a parallel plate capacitor depends on:  
+    A) Area of plates and distance between them  
+    B) Only area of plates  
+    C) Only distance between plates  
+    D) Neither  
+    **Answer:** A
+
+17. The unit of electric charge is:  
+    A) Coulomb  
+    B) Ampere  
+    C) Volt  
+    D) Ohm  
+    **Answer:** A
+
+18. The resistance of a wire depends on:  
+    A) Length and area of cross-section  
+    B) Length only  
+    C) Area only  
+    D) Neither  
+    **Answer:** A
+
+19. The frequency of a wave is 50 Hz and wavelength is 6 m. The speed of the wave is:  
+    A) 300 m/s  
+    B) 8.3 m/s  
+    C) 56 m/s  
+    D) 44 m/s  
+    **Answer:** A
+
+20. The angle of incidence equals the angle of reflection in:  
+    A) Refraction  
+    B) Reflection  
+    C) Diffraction  
+    D) Polarization  
+    **Answer:** B
+
+21. The refractive index of a medium is:  
+    A) Ratio of speed of light in vacuum to speed in medium  
+    B) Ratio of speed in medium to speed in vacuum  
+    C) Product of speeds  
+    D) Difference of speeds  
+    **Answer:** A
+
+22. The energy of a photon is given by:  
+    A) \( E = h\nu \)  
+    B) \( E = mc^2 \)  
+    C) \( E = \frac{1}{2}mv^2 \)  
+    D) \( E = qV \)  
+    **Answer:** A
+
+23. The half-life of a radioactive substance is the time in which:  
+    A) Half the sample decays  
+    B) The sample completely decays  
+    C) The sample doubles  
+    D) The sample remains unchanged  
+    **Answer:** A
+
+24. The unit of Planck’s constant is:  
+    A) Joule-second  
+    B) Watt  
+    C) Volt  
+    D) Coulomb  
+    **Answer:** A
+
+25. The photoelectric effect proves that light behaves as:  
+    A) Wave  
+    B) Particle  
+    C) Both wave and particle  
+    D) Neither  
+    **Answer:** B
+
+26. The electric field inside a conductor is:  
+    A) Zero  
+    B) Maximum  
+    C) Depends on conductor  
+    D) Infinite  
+    **Answer:** A
+
+27. The force between two charges varies inversely as the square of the distance between them. This is known as:  
+    A) Newton’s law  
+    B) Coulomb’s law  
+    C) Ohm’s law  
+    D) Faraday’s law  
+    **Answer:** B
+
+28. The SI unit of magnetic field is:  
+    A) Tesla  
+    B) Weber  
+    C) Ampere  
+    D) Henry  
+    **Answer:** A
+
+29. The electric power consumed in a circuit is:  
+    A) \( VI \)  
+    B) \( V/I \)  
+    C) \( I/V \)  
+    D) \( V^2/I \)  
+    **Answer:** A
+
+30. The magnetic force on a moving charge is maximum when velocity is:  
+    A) Parallel to magnetic field  
+    B) Perpendicular to magnetic field  
+    C) At 45° to magnetic field  
+    D) Zero  
+    **Answer:** B
+
+31. The unit of inductance is:  
+    A) Henry  
+    B) Tesla  
+    C) Weber  
+    D) Ohm  
+    **Answer:** A
+
+32. The energy stored in a capacitor is:  
+    A) \( \frac{1}{2}CV^2 \)  
+    B) \( CV \)  
+    C) \( \frac{1}{2}CV \)  
+    D) \( C^2V \)  
+    **Answer:** A
+
+33. The electric potential energy of a system of charges depends on:  
+    A) Charges and their positions  
+    B) Charges only  
+    C) Positions only  
+    D) Neither  
+    **Answer:** A
+
+34. The unit of electric potential is:  
+    A) Volt  
+    B) Ampere  
+    C) Coulomb  
+    D) Ohm  
+    **Answer:** A
+
+35. The resistance of a wire is 10 Ω. If length is doubled and area halved, new resistance is:  
+    A) 20 Ω  
+    B) 40 Ω  
+    C) 80 Ω  
+    D) 10 Ω  
+    **Answer:** C
+
+36. The magnetic moment of a current loop is:  
+    A) \( IA \)  
+    B) \( I/A \)  
+    C) \( A/I \)  
+    D) \( I^2A \)  
+    **Answer:** A
+
+37. The unit of electric current is:  
+    A) Ampere  
+    B) Volt  
+    C) Ohm  
+    D) Coulomb  
+    **Answer:** A
+
+38. The capacitance of a capacitor depends on:  
+    A) Area of plates and distance between them  
+    B) Only area  
+    C) Only distance  
+    D) Neither  
+    **Answer:** A
+
+39. The speed of light in vacuum is approximately:  
+    A) \( 3 \times 10^8 \) m/s  
+    B) \( 3 \times 10^6 \) m/s  
+    C) \( 3 \times 10^5 \) m/s  
+    D) \( 3 \times 10^7 \) m/s  
+    **Answer:** A
+
+40. The angle of deviation in prism depends on:  
+    A) Angle of prism and refractive index  
+    B) Only angle of prism  
+    C) Only refractive index  
+    D) Neither  
+    **Answer:** A
+
+41. The unit of frequency is:  
+    A) Hertz  
+    B) Second  
+    C) Meter  
+    D) Watt  
+    **Answer:** A
+
+42. The wavelength of visible light lies between:  
+    A) 400 nm to 700 nm  
+    B) 100 nm to 400 nm  
+    C) 700 nm to 1000 nm  
+    D) 10 nm to 100 nm  
+    **Answer:** A
+
+43. The electric field due to a point charge varies as:  
+    A) \( \frac{1}{r^2} \)  
+    B) \( \frac{1}{r} \)  
+    C) \( r^2 \)  
+    D) \( r \)  
+    **Answer:** A
+
+44. The unit of electric flux is:  
+    A) Volt meter  
+    B) Newton meter squared per coulomb  
+    C) Coulomb  
+    D) Tesla  
+    **Answer:** B
+
+45. The energy of a capacitor is stored in:  
+    A) Electric field  
+    B) Magnetic field  
+    C) Both  
+    D) Neither  
+    **Answer:** A
+
+---
+
+## Chemistry (45 Questions)
+
+1. Hybridization of carbon in \( CH_4 \) is:  
+   A) sp  
+   B) sp^2  
+   C) sp^3  
+   D) dsp^2  
+   **Answer:** C
+
+2. pH of 0.001 M HCl solution is:  
+   A) 1  
+   B) 2  
+   C) 3  
+   D) 4  
+   **Answer:** C
+
+3. Atomic number of chlorine is 17. Its valency is:  
+   A) 1  
+   B) 3  
+   C) 5  
+   D) 7  
+   **Answer:** A
+
+4. The major product of ethene reacting with HBr in presence of peroxide is:  
+   A) Bromoethane  
+   B) 1-Bromoethane  
+   C) 2-Bromoethane  
+   D) Ethanol  
+   **Answer:** B
+
+5. The oxidation state of sulfur in \( H_2SO_4 \) is:  
+   A) +4  
+   B) +6  
+   C) +2  
+   D) +1  
+   **Answer:** B
+
+6. The molecular formula of glucose is:  
+   A) \( C_6H_{12}O_6 \)  
+   B) \( C_6H_6O_6 \)  
+   C) \( C_5H_{10}O_5 \)  
+   D) \( C_7H_{14}O_7 \)  
+   **Answer:** A
+
+7. The catalyst in Haber’s process is:  
+   A) Iron  
+   B) Nickel  
+   C) Platinum  
+   D) Copper  
+   **Answer:** A
+
+8. The gas evolved when zinc reacts with dilute hydrochloric acid is:  
+   A) Oxygen  
+   B) Hydrogen  
+   C) Nitrogen  
+   D) Carbon dioxide  
+   **Answer:** B
+
+9. The atomic number of oxygen is:  
+   A) 6  
+   B) 7  
+   C) 8  
+   D) 9  
+   **Answer:** C
+
+10. The pH of pure water is:  
+    A) 7  
+    B) 1  
+    C) 14  
+    D) 0  
+    **Answer:** A
+
+11. The formula of baking soda is:  
+    A) \( NaHCO_3 \)  
+    B) \( Na_2CO_3 \)  
+    C) \( NaOH \)  
+    D) \( NaCl \)  
+    **Answer:** A
+
+12. The process of converting solid directly into gas is called:  
+    A) Melting  
+    B) Sublimation  
+    C) Evaporation  
+    D) Condensation  
+    **Answer:** B
+
+13. The element with atomic number 12 is:  
+    A) Sodium  
+    B) Magnesium  
+    C) Aluminium  
+    D) Silicon  
+    **Answer:** B
+
+14. The strongest acid among the following is:  
+    A) HCl  
+    B) HNO_3  
+    C) H_2SO_4  
+    D) HF  
+    **Answer:** C
+
+15. The valency of nitrogen in ammonia (NH_3) is:  
+    A) 1  
+    B) 2  
+    C) 3  
+    D) 4  
+    **Answer:** C
+
+16. The gas used in the preparation of ammonia is:  
+    A) Nitrogen  
+    B) Oxygen  
+    C) Hydrogen  
+    D) Carbon dioxide  
+    **Answer:** C
+
+17. The chemical formula of gypsum is:  
+    A) \( CaSO_4 \cdot 2H_2O \)  
+    B) \( CaCO_3 \)  
+    C) \( CaO \)  
+    D) \( CaCl_2 \)  
+    **Answer:** A
+
+18. The process of rusting involves:  
+    A) Oxidation  
+    B) Reduction  
+    C) Neutralization  
+    D) Sublimation  
+    **Answer:** A
+
+19. The atomic mass of carbon is:  
+    A) 6  
+    B) 12  
+    C) 14  
+    D) 16  
+    **Answer:** B
+
+20. The chemical formula of water is:  
+    A) H_2O  
+    B) H_2O_2  
+    C) OH  
+    D) HO_2  
+    **Answer:** A
+
+21. The element used in making nuclear reactors is:  
+    A) Uranium  
+    B) Thorium  
+    C) Plutonium  
+    D) All of these  
+    **Answer:** D
+
+22. The process of removing impurities from metals is called:  
+    A) Smelting  
+    B) Refining  
+    C) Alloying  
+    D) Electroplating  
+    **Answer:** B
+
+23. The chemical formula of common salt is:  
+    A) NaCl  
+    B) KCl  
+    C) CaCl_2  
+    D) MgCl_2  
+    **Answer:** A
+
+24. The gas responsible for greenhouse effect is:  
+    A) Oxygen  
+    B) Nitrogen  
+    C) Carbon dioxide  
+    D) Hydrogen  
+    **Answer:** C
+
+25. The element with atomic number 1 is:  
+    A) Helium  
+    B) Hydrogen  
+    C) Lithium  
+    D) Neon  
+    **Answer:** B
+
+26. The process of electrolysis involves:  
+    A) Chemical reaction  
+    B) Electrical decomposition  
+    C) Physical change  
+    D) Nuclear reaction  
+    **Answer:** B
+
+27. The chemical formula of methane is:  
+    A) CH_4  
+    B) C_2H_6  
+    C) C_3H_8  
+    D) C_4H_{10}  
+    **Answer:** A
+
+28. The gas liberated when acid reacts with metal is:  
+    A) Oxygen  
+    B) Hydrogen  
+    C) Nitrogen  
+    D) Carbon dioxide  
+    **Answer:** B
+
+29. The atomic number of helium is:  
+    A) 1  
+    B) 2  
+    C) 3  
+    D) 4  
+    **Answer:** B
+
+30. The chemical formula of ozone is:  
+    A) O_2  
+    B) O_3  
+    C) O_4  
+    D) O  
+    **Answer:** B
+
+31. The process of converting liquid to gas is called:  
+    A) Melting  
+    B) Evaporation  
+    C) Condensation  
+    D) Sublimation  
+    **Answer:** B
+
+32. The chemical formula of sulfuric acid is:  
+    A) HCl  
+    B) H_2SO_4  
+    C) HNO_3  
+    D) H_2CO_3  
+    **Answer:** B
+
+33. The element used in making pencils is:  
+    A) Graphite  
+    B) Diamond  
+    C) Carbon  
+    D) Both A and C  
+    **Answer:** D
+
+34. The atomic number of sodium is:  
+    A) 10  
+    B) 11  
+    C) 12  
+    D) 13  
+    **Answer:** B
+
+35. The chemical formula of ammonia is:  
+    A) NH_3  
+    B) NH_4  
+    C) N_2H_4  
+    D) NH_2  
+    **Answer:** A
+
+36. The gas used in refrigerators is:  
+    A) Ammonia  
+    B) Chlorofluorocarbons  
+    C) Carbon dioxide  
+    D) Oxygen  
+    **Answer:** B
+
+37. The chemical formula of baking soda is:  
+    A) NaHCO_3  
+    B) Na_2CO_3  
+    C) NaOH  
+    D) NaCl  
+    **Answer:** A
+
+38. The process of rusting requires:  
+    A) Water and oxygen  
+    B) Water only  
+    C) Oxygen only  
+    D) Neither  
+    **Answer:** A
+
+39. The atomic mass of hydrogen is:  
+    A) 1  
+    B) 2  
+    C) 3  
+    D) 4  
+    **Answer:** A
+
+40. The chemical formula of ethane is:  
+    A) C_2H_6  
+    B) C_2H_4  
+    C) C_3H_8  
+    D) C_4H_{10}  
+    **Answer:** A
+
+41. The element used in making steel is:  
+    A) Carbon  
+    B) Iron  
+    C) Nickel  
+    D) Chromium  
+    **Answer:** B
+
+42. The gas used in welding is:  
+    A) Oxygen  
+    B) Acetylene  
+    C) Hydrogen  
+    D) Nitrogen  
+    **Answer:** B
+
+43. The chemical formula of hydrochloric acid is:  
+    A) HCl  
+    B) H_2SO_4  
+    C) HNO_3  
+    D) H_2CO_3  
+    **Answer:** A
+
+44. The element with atomic number 26 is:  
+    A) Iron  
+    B) Copper  
+    C) Zinc  
+    D) Nickel  
+    **Answer:** A
+
+45. The process of photosynthesis involves:  
+    A) Carbon dioxide and water  
+    B) Oxygen and water  
+    C) Carbon dioxide and oxygen  
+    D) Nitrogen and water  
+    **Answer:** A
+
+---
+
+## Botany (45 Questions)
+
+1. Photosynthesis takes place in:  
+   A) Mitochondria  
+   B) Chloroplast  
+   C) Nucleus  
+   D) Ribosome  
+   **Answer:** B
+
+2. Male reproductive part of flower is:  
+   A) Stigma  
+   B) Ovary  
+   C) Anther  
+   D) Style  
+   **Answer:** C
+
+3. Basic unit of life is:  
+   A) Atom  
+   B) Cell  
+   C) Tissue  
+   D) Organ  
+   **Answer:** B
+
+4. The process of transpiration occurs mainly through:  
+   A) Stomata  
+   B) Cuticle  
+   C) Phloem  
+   D) Xylem  
+   **Answer:** A
+
+5. The plant hormone responsible for cell elongation is:  
+   A) Auxin  
+   B) Gibberellin  
+   C) Cytokinin  
+   D) Ethylene  
+   **Answer:** A
+
+6. The green pigment in plants is:  
+   A) Chlorophyll  
+   B) Carotene  
+   C) Xanthophyll  
+   D) Anthocyanin  
+   **Answer:** A
+
+7. The process of movement of water through a plant is called:  
+   A) Transpiration  
+   B) Photosynthesis  
+   C) Respiration  
+   D) Absorption  
+   **Answer:** A
+
+8. The tissue responsible for transport of water in plants is:  
+   A) Phloem  
+   B) Xylem  
+   C) Parenchyma  
+   D) Collenchyma  
+   **Answer:** B
+
+9. The process by which plants lose water is called:  
+   A) Transpiration  
+   B) Respiration  
+   C) Photosynthesis  
+   D) Guttation  
+   **Answer:** A
+
+10. The part of the plant that absorbs water is:  
+    A) Stem  
+    B) Leaf  
+    C) Root  
+    D) Flower  
+    **Answer:** C
+
+11. The male gamete in plants is:  
+    A) Pollen grain  
+    B) Ovule  
+    C) Egg cell  
+    D) Stigma  
+    **Answer:** A
+
+12. The female reproductive part of flower is:  
+    A) Anther  
+    B) Stigma  
+    C) Ovary  
+    D) Style  
+    **Answer:** C
+
+13. The process of fertilization in plants occurs in:  
+    A) Ovule  
+    B) Stigma  
+    C) Style  
+    D) Anther  
+    **Answer:** A
+
+14. The seed leaves in dicot plants are:  
+    A) One  
+    B) Two  
+    C) Three  
+    D) Four  
+    **Answer:** B
+
+15. The process of seed formation is called:  
+    A) Germination  
+    B) Pollination  
+    C) Fertilization  
+    D) Seed dispersal  
+    **Answer:** C
+
+16. The plant hormone responsible for fruit ripening is:  
+    A) Auxin  
+    B) Gibberellin  
+    C) Ethylene  
+    D) Cytokinin  
+    **Answer:** C
+
+17. The process of breaking seed dormancy is called:  
+    A) Germination  
+    B) Stratification  
+    C) Pollination  
+    D) Fertilization  
+    **Answer:** B
+
+18. The part of the plant that develops into fruit is:  
+    A) Ovule  
+    B) Ovary  
+    C) Stigma  
+    D) Style  
+    **Answer:** B
+
+19. The plant tissue responsible for growth is:  
+    A) Parenchyma  
+    B) Collenchyma  
+    C) Sclerenchyma  
+    D) Meristem  
+    **Answer:** D
+
+20. The process by which plants make their own food is:  
+    A) Respiration  
+    B) Photosynthesis  
+    C) Transpiration  
+    D) Fermentation  
+    **Answer:** B
+
+21. The stomata are mainly found on:  
+    A) Upper surface of leaf  
+    B) Lower surface of leaf  
+    C) Stem  
+    D) Root  
+    **Answer:** B
+
+22. The vascular tissue in plants includes:  
+    A) Xylem and Phloem  
+    B) Parenchyma and Collenchyma  
+    C) Sclerenchyma and Parenchyma  
+    D) Collenchyma and Sclerenchyma  
+    **Answer:** A
+
+23. The plant hormone that promotes cell division is:  
+    A) Auxin  
+    B) Cytokinin  
+    C) Gibberellin  
+    D) Ethylene  
+    **Answer:** B
+
+24. The process of shedding leaves is called:  
+    A) Germination  
+    B) Abscission  
+    C) Pollination  
+    D) Fertilization  
+    **Answer:** B
+
+25. The part of the plant that anchors it to the soil is:  
+    A) Stem  
+    B) Root  
+    C) Leaf  
+    D) Flower  
+    **Answer:** B
+
+26. The food conducting tissue in plants is:  
+    A) Xylem  
+    B) Phloem  
+    C) Parenchyma  
+    D) Collenchyma  
+    **Answer:** B
+
+27. The process of movement of food in plants is called:  
+    A) Transpiration  
+    B) Photosynthesis  
+    C) Translocation  
+    D) Respiration  
+    **Answer:** C
+
+28. The plant hormone responsible for dormancy is:  
+    A) Abscisic acid  
+    B) Auxin  
+    C) Gibberellin  
+    D) Cytokinin  
+    **Answer:** A
+
+29. The part of the plant that contains chlorophyll is:  
+    A) Root  
+    B) Stem  
+    C) Leaf  
+    D) Flower  
+    **Answer:** C
+
+30. The process of water loss from leaves is:  
+    A) Transpiration  
+    B) Respiration  
+    C) Photosynthesis  
+    D) Guttation  
+    **Answer:** A
+
+31. The male gametophyte in plants is:  
+    A) Pollen grain  
+    B) Ovule  
+    C) Egg cell  
+    D) Stigma  
+    **Answer:** A
+
+32. The female gametophyte in plants is:  
+    A) Pollen grain  
+    B) Ovule  
+    C) Egg cell  
+    D) Stigma  
+    **Answer:** B
+
+33. The process of transfer of pollen from anther to stigma is called:  
+    A) Fertilization  
+    B) Pollination  
+    C) Germination  
+    D) Seed dispersal  
+    **Answer:** B
+
+34. The seed coat develops from:  
+    A) Ovule  
+    B) Ovary  
+    C) Integuments  
+    D) Embryo  
+    **Answer:** C
+
+35. The part of the seed that develops into the root is:  
+    A) Plumule  
+    B) Radicle  
+    C) Cotyledon  
+    D) Endosperm  
+    **Answer:** B
+
+36. The part of the seed that develops into the shoot is:  
+    A) Plumule  
+    B) Radicle  
+    C) Cotyledon  
+    D) Endosperm  
+    **Answer:** A
+
+37. The food storage tissue in seeds is:  
+    A) Endosperm  
+    B) Cotyledon  
+    C) Embryo  
+    D) Seed coat  
+    **Answer:** A
+
+38. The process of seed germination requires:  
+    A) Water  
+    B) Oxygen  
+    C) Suitable temperature  
+    D) All of these  
+    **Answer:** D
+
+39. The plant hormone that promotes seed germination is:  
+    A) Gibberellin  
+    B) Auxin  
+    C) Cytokinin  
+    D) Ethylene  
+    **Answer:** A
+
+40. The process of fruit formation without fertilization is called:  
+    A) Parthenocarpy  
+    B) Pollination  
+    C) Fertilization  
+    D) Germination  
+    **Answer:** A
+
+41. The plant tissue that provides mechanical support is:  
+    A) Parenchyma  
+    B) Collenchyma  
+    C) Sclerenchyma  
+    D) Xylem  
+    **Answer:** C
+
+42. The process by which plants lose excess water droplets is:  
+    A) Transpiration  
+    B) Guttation  
+    C) Respir
